@@ -1,0 +1,13 @@
+/.venv/
+/runtime/
+__pycache__/
+*.pyc
+/AI-Vtuber/log/
+/AI-Vtuber/out/
+/AI-Vtuber/cookie/
+/resources/qwen3-4b/
+/resources/bge-small-zh-v1.5/
+/resources/kokoro-int8-multi-lang-v1_1/
+/resources/wheels/
+/AI-Vtuber/
+*.bak

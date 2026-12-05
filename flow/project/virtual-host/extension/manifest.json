@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "商品导播台 · 抖音弹幕",
+  "version": "1.0.0",
+  "description": "选择自己直播间的一条可见评论，将后续同类评论转发至本机商品导播台。",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:18660/*",
+    "https://live.douyin.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

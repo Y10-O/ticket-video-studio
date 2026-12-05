@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>晓伊的赛前看台 · 羽毛球排练</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ui/badminton.css"><link rel="stylesheet" href="/ui/stage-audio.css"></head>
+<body><main class="stage" id="arena">
+  <div id="loading">正在载入虚拟形象…</div>
+  <canvas id="avatar" aria-label="虚拟主播晓伊"></canvas>
+  <header><strong>晓伊 · AI 虚拟主播</strong><small>本地排练</small></header>
+  <section class="card">
+    <small><span id="eventSource">本地排练</span><span id="kind"></span></small>
+    <h1 id="name">羽毛球双打邀请赛</h1>
+    <div id="questionLine" hidden></div>
+    <p id="subtitle" aria-live="polite"></p>
+    <aside id="ticketInfo" hidden aria-label="示例票档与看台">
+      <div class="facts" id="priceFacts"><small id="priceSource">票档</small><div id="tiers"></div></div>
+      <div class="facts" id="sessionFacts" hidden><small id="sessionSource">示例场次</small><div id="sessionLabels"></div></div>
+      <figure id="map" hidden><canvas id="court" aria-label="看台视角示意"></canvas><figcaption id="angle"></figcaption></figure>
+    </aside>
+  </section>
+</main>
+<script src="/vendor/pixi-6.5.10.min.js"></script><script src="/live2d/js/live2dcubismcore.js"></script><script src="/vendor/cubism4-0.4.0.min.js"></script>
+<script src="/ui/badminton.js"></script><script src="/ui/stage.js"></script></body></html>

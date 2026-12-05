@@ -1,0 +1,23 @@
+#enable-stage-sound {
+  position: fixed;
+  z-index: 10;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  padding: .65rem 1.1rem;
+  border: 1px solid #fff9;
+  border-radius: .5rem;
+  background: #213b2e;
+  color: white;
+  font: 600 1rem/1.4 "Microsoft YaHei UI", sans-serif;
+  cursor: pointer;
+}
+
+#enable-stage-sound.desk-monitor {
+  top: 13%;
+  right: 5%;
+  bottom: auto;
+  left: auto;
+  transform: none;
+  font-size: .875rem;
+}

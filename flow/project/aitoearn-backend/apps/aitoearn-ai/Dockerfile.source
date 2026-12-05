@@ -1,0 +1,13 @@
+FROM aitoearn/aitoearn-ai:latest AS compiler
+WORKDIR /app/apps/aitoearn-ai
+RUN npm install --global typescript@5.9.3
+COPY tsconfig.base.json /app/
+COPY apps/aitoearn-ai/tsconfig*.json ./
+RUN rm -rf src
+COPY apps/aitoearn-ai/src/ src/
+RUN tsc -p tsconfig.app.json --noCheck --rootDir src --outDir /compiled
+
+FROM aitoearn/aitoearn-ai:latest
+RUN rm -rf /app/apps/aitoearn-ai/src /app/apps/aitoearn-ai/node_modules/@musistudio/claude-code-router /app/node_modules/.pnpm/@musistudio+claude-code-router@2.0.0
+COPY --from=compiler /compiled/ /app/apps/aitoearn-ai/src/
+COPY apps/aitoearn-ai/src/core/agent/skills/ /app/apps/aitoearn-ai/src/core/agent/skills/

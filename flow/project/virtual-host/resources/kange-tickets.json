@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cbsl-2026-ruichang",
+    "name": "羽超联赛 · 瑞昌站",
+    "stage": "tickets",
+    "aliases": ["羽超瑞昌", "瑞昌站"],
+    "sport": "羽毛球",
+    "station": "瑞昌",
+    "sessionDates": ["2026-12-03", "2026-12-04", "2026-12-05"],
+    "source": {
+      "account": "看个比赛",
+      "works": ["https://www.douyin.com/video/7714166098887070079", "https://www.douyin.com/video/7715228352944576886"],
+      "notice": "https://www.sina.cn/news/detail/5360866599373879.html",
+      "providerNotice": "https://www.sina.cn/news/detail/5360898186151492.html",
+      "checkedOn": "2026-12-04",
+      "douyinProductUrl": null
+    },
+    "tiers": [
+      {"zone": "tier-b", "label": "B档", "price": 88},
+      {"zone": "tier-a", "label": "A档", "price": 188},
+      {"zone": "tier-vip", "label": "VIP", "price": 288}
+    ],
+    "intro": [
+      "欢迎来晓伊的赛前看台！这次咱们聊羽超联赛瑞昌站。",
+      "想挑哪一档，或者想知道一天有几个场次？我把联赛公布的资料放在手边啦。"
+    ],
+    "faq": [
+      {"cue": "sessions", "questions": ["比赛几号", "每天几点开赛", "周六有什么场次"], "answer": "联赛公布的瑞昌站赛程是二〇二六年十二月三日至五日，每天十三点半和十八点半各一场。"},
+      {"cue": "venue", "questions": ["比赛在哪里", "哪个场馆"], "answer": "瑞昌站的比赛场馆是瑞昌市体育公园体育馆。"},
+      {"cue": "children", "questions": ["儿童需要买票吗", "三岁可以入场吗"], "answer": "按瑞昌站公告，未满三周岁的儿童不能入场，满三周岁起需要购票。"},
+      {"cue": "entry", "questions": ["怎么入场", "需要实名吗"], "answer": "瑞昌站公告要求实名购票，入场时带上本人的有效证件。"}
+    ]
+  }
+]

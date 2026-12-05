@@ -1,0 +1,9 @@
+[
+  { "name": "Content Management", "translationKey": "header.draftBox", "path": "/" },
+  { "name": "AI Publish", "translationKey": "aiSocial", "path": "/ai-social" },
+  { "name": "Task History", "translationKey": "tasksHistory", "path": "/tasks-history" },
+  { "name": "Publish", "translationKey": "accounts", "path": "/accounts" },
+  { "name": "Publishing channels", "translationKey": "publishingChannels", "path": "/accounts/channels" },
+  { "name": "Multi-account live studio", "translationKey": "liveMatrix", "path": "/accounts/live" },
+  { "name": "Agent Assets", "translationKey": "header.agentAssets", "path": "/agent-assets" }
+]

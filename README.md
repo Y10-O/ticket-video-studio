@@ -96,6 +96,14 @@ ticket-video-studio/
 └── templates/             # 分镜骨架
 ```
 
+## 内置 AiToEarn Flow 源码（`flow/`）
+
+`flow/` 是 [AiToEarn](https://github.com/yikart/AiToEarn)（MIT 许可证）的源码副本，用于本机发布链路与账号管理的参考实现。
+
+- 已排除：`node_modules`、构建产物、`.local` 本地数据、`local.config.yaml` 个人配置、登录 token、日志、数据库文件
+- 目录内保留原项目的 `LICENSE` 与版权声明，使用时请遵守其 MIT 条款
+- 需要运行它时，按 `flow/README.md` 自行安装依赖，并复制 `config.yaml` 为你自己的配置（不要提交个人密钥）
+
 ## 音乐与素材
 
 - 仓库内的 `remotion-app/public/audio/ticket-bgm.m4a` 是**静音占位**，请替换成你有权使用的音乐。

@@ -1,0 +1,51 @@
+name: aitoearn-source
+services:
+  mongodb:
+    image: mongo:latest
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "127.0.0.1:27018:27017"
+    volumes:
+      - mongo:/data/db
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "try { if (db.hello().isWritablePrimary) quit(0); if (!db.hello().setName) rs.initiate({_id:'rs0',members:[{_id:0,host:'mongodb:27017'}]}); } catch(e) { print(e.codeName); } quit(1)"
+      interval: 3s
+      timeout: 8s
+      retries: 40
+
+  redis:
+    image: redis:latest
+    ports:
+      - "127.0.0.1:6380:6379"
+    volumes:
+      - redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  storage:
+    image: rustfs/rustfs:latest
+    environment:
+      RUSTFS_ACCESS_KEY: rustfsadmin
+      RUSTFS_SECRET_KEY: rustfsadmin
+    ports:
+      - "127.0.0.1:9100:9000"
+    volumes:
+      - storage:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9000/health"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  mongo:
+  redis:
+  storage:

@@ -1,0 +1,20 @@
+[
+  {"id":"douyin","zh":"抖音","en":"Douyin","login":"qr","native":"douyin","modes":["video","note"]},
+  {"id":"kuaishou","zh":"快手","en":"Kuaishou","login":"qr","native":"KWAI","modes":["video","note"]},
+  {"id":"xiaohongshu","zh":"小红书","en":"RedNote","login":"qr","native":"xhs","modes":["video","note"]},
+  {"id":"tencent","zh":"微信视频号","en":"WeChat Channels","login":"qr","native":"wxSph","modes":["video"]},
+  {"id":"wechat","zh":"微信公众号","en":"WeChat Official Account","login":"admin","native":"wxGzh","modes":["article"]},
+  {"id":"bilibili","zh":"哔哩哔哩","en":"Bilibili","login":"terminal","native":"bilibili","modes":["video"]},
+  {"id":"baijiahao","zh":"百家号","en":"Baijiahao","login":"qr","native":"","modes":["video"]},
+  {"id":"alipay","zh":"支付宝生活号","en":"Alipay Life","login":"qr","native":"","modes":["video"]},
+  {"id":"weibo","zh":"微博","en":"Weibo","login":"qr","native":"","modes":["video"]},
+  {"id":"hupu","zh":"虎扑","en":"Hupu","login":"qq","native":"","modes":["video"]},
+  {"id":"dayu","zh":"大鱼号","en":"Dayu","login":"browser","native":"","modes":["video","article"]},
+  {"id":"zhihu","zh":"知乎","en":"Zhihu","login":"browser","native":"","modes":["video","article"]},
+  {"id":"xueqiu","zh":"雪球","en":"Xueqiu","login":"browser","native":"","modes":["article"]},
+  {"id":"youtube","zh":"YouTube","en":"YouTube","login":"browser","native":"youtube","modes":["video"]},
+  {"id":"instagram","zh":"Instagram","en":"Instagram","login":"browser","native":"instagram","modes":["video","note"]},
+  {"id":"facebook","zh":"Facebook 个人主页","en":"Facebook profile","login":"browser","native":"facebook","modes":["video","note"]},
+  {"id":"facebook-page","zh":"Facebook 公共主页","en":"Facebook Page","login":"browser","native":"facebook","modes":["video","note"]},
+  {"id":"tiktok","zh":"TikTok","en":"TikTok","login":"tiktok","native":"tiktok","modes":["video"]}
+]

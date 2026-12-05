@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商品直播导播台</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ui/style.css">
+<body><main><header><div><div class="eyebrow"><span class="pilot"></span> AI-VTUBER</div><h1>商品直播导播台</h1></div><div class="headActions"><span id="status" class="chip">连接中</span><a href="/stage" target="_blank" rel="noopener">打开主播画面 ↗</a></div></header>
+<div class="layout"><section class="preview"><iframe title="主播画面预览" src="/stage?preview=1&amp;monitor=1" allow="autoplay"></iframe><div class="previewFoot"><span>主播画面</span><span>9 ∶ 16</span></div></section>
+<div class="panel"><section><div class="heading"><h2>播出控制</h2><span id="queue"></span></div>
+<label><span id="productLabel">当前讲解商品</span><select id="products"></select></label><div class="twocol"><label>主持模式<select id="mode"><option value="operator">人工主持</option><option value="rehearsal">自动排练</option></select></label><button id="start">开始</button><button id="stop" class="secondary">暂停</button></div>
+<div id="ticketSourcePanel" hidden><p id="sourceInfo" class="hint"></p>
+<form id="pickWork"><input id="workUrl" aria-label="看个比赛作品链接" placeholder="粘贴已收录的抖音作品链接" required><button class="secondary">查找票单</button></form>
+<p id="workResult" role="status" class="hint"></p></div>
+<p id="modeHint" class="hint"></p><div class="cue"><small id="scriptLabel">当前讲稿</small><p id="script">—</p><button id="next" class="secondary">播下一段</button></div></section>
+<section><div class="heading"><h2>弹幕问答</h2><button id="pair" class="textBtn">复制弹幕连接码</button></div>
+<form id="ask"><input id="question" maxlength="300" placeholder="试问：这个多少钱？" aria-label="测试弹幕" required><button>发测试弹幕</button></form><div id="drafts"></div><p id="notice" role="status"></p></section>
+<section><div class="heading"><h2>播出记录</h2><span>本次会话</span></div><div id="events"></div></section>
+<details><summary>编辑商品资料</summary><p class="hint">可修改名称、简称、逐段讲稿和常见问答。保存后会清空旧商品的待播内容。</p><textarea id="catalog" rows="13" spellcheck="false" aria-label="商品 JSON"></textarea><button id="save">保存商品资料</button></details></div></div>
+</main><script src="/ui/desk.js"></script></body></html>

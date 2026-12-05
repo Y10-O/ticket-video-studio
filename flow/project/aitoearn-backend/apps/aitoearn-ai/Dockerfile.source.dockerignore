@@ -1,0 +1,7 @@
+**
+!tsconfig.base.json
+!apps/
+!apps/aitoearn-ai/
+!apps/aitoearn-ai/tsconfig*.json
+!apps/aitoearn-ai/src/
+!apps/aitoearn-ai/src/**

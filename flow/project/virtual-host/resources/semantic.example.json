@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "base_url": "http://127.0.0.1:11434/v1",
+  "model": "填写已安装模型名",
+  "api_key": ""
+}

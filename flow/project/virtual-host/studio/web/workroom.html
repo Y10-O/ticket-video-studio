@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主播工位</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ui/workroom.css"><link rel="stylesheet" href="/ui/stage-audio.css"></head>
+<body><main class="workroom">
+  <canvas id="avatar" aria-label="虚拟主播"></canvas>
+  <header><div><small>AI 虚拟主播</small><h1 id="name">主播工位</h1></div>
+    <span id="activity">本地排练</span></header>
+  <div id="loading" role="status">主播正在入座…</div>
+  <section id="dialog" aria-live="polite" hidden><small id="viewerLine"></small><p id="subtitle"></p></section>
+  <figure class="notebook" aria-label="主播正在画的手账">
+    <div class="page"><span class="page-title">今日待办</span><span id="pageNumber"></span>
+      <canvas id="paper" aria-label="实时涂鸦"></canvas></div>
+  </figure>
+  <footer>Live2D 示例角色 © Live2D Inc.</footer>
+</main>
+<script src="/vendor/pixi-6.5.10.min.js"></script><script src="/live2d/js/live2dcubismcore.js"></script>
+<script src="/vendor/cubism4-0.4.0.min.js"></script><script src="/ui/workroom.js"></script><script src="/ui/stage.js"></script>
+</body></html>
