@@ -1,0 +1,12 @@
+{
+  "name": "ticket-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "票务短视频批量生产流水线（Remotion + Python）",
+  "scripts": {
+    "install:render": "cd remotion-app && npm install",
+    "render:ticket": "python tools/render_ticket.py tickets/",
+    "render:one": "python tools/render_ticket.py tickets/concert.json",
+    "check": "python tools/render_ticket.py tickets/ --dry-run"
+  }
+}

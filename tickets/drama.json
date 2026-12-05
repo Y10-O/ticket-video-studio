@@ -1,0 +1,79 @@
+{
+  "id": "demo-drama",
+  "category": "话剧",
+  "city": "杭州",
+  "date": "2026.09.12",
+  "subtitle": "示例 · 话剧",
+  "show": "雷雨 · 全新复排版",
+  "showLines": [
+    "雷雨",
+    "全新复排版"
+  ],
+  "priceFrom": 180,
+  "onSaleText": "8 月 1 日 12:00",
+  "decisionTitle": "话剧怎么选座？",
+  "decision": [
+    {
+      "q": "想看表情细节",
+      "a": "前区中轴，第六到十排"
+    },
+    {
+      "q": "想看整体调度",
+      "a": "楼座前排，画面完整"
+    },
+    {
+      "q": "第一次看",
+      "a": "中区偏左，字幕屏清楚"
+    }
+  ],
+  "poster": "",
+  "dateText": "9 月 12 日 · 周六 19:30",
+  "venue": "示例大剧院",
+  "address": "杭州市 · 示例路 18 号",
+  "tiers": [
+    {
+      "name": "楼座",
+      "price": 180,
+      "status": "在售"
+    },
+    {
+      "name": "中区",
+      "price": 380,
+      "status": "紧张"
+    },
+    {
+      "name": "前区",
+      "price": 580,
+      "status": "售罄"
+    }
+  ],
+  "scarcityLabel": "余票提示",
+  "scarcityText": "中区剩少量",
+  "stockRatio": 0.25,
+  "deadlineText": "距开票 6 天 · 以官方页面为准",
+  "channel": "官方票务平台",
+  "searchKey": "雷雨 话剧 杭州",
+  "refundText": "开票后 48 小时内可退，之后按阶梯收取手续费，以购票页为准。",
+  "disclaimer": "示例数据。票价、余票与开票时间以官方页面为准，请通过官方渠道购票。",
+  "cta": "剧场见",
+  "handle": "@示例账号",
+  "captions": {
+    "hook": "杭州 · 9 月 12 日 · ¥180 起",
+    "why": "全新复排 · 阵容换血 · 只演 12 场",
+    "decision": "按视角和预算选座",
+    "info": "9 月 12 日 19:30 · 示例大剧院",
+    "tiers": "三档票价，按需选择",
+    "scarcity": "中区剩少量",
+    "channel": "搜索「雷雨 话剧 杭州」",
+    "end": "剧场见"
+  },
+  "accent": "gold",
+  "whyTitle": "这版为什么值得看",
+  "why": [
+    "全新复排，舞美重做",
+    "主演阵容换血",
+    "首轮只演 12 场"
+  ],
+  "socialProof": "3.2 万",
+  "socialProofLabel": "人想看（示例）"
+}

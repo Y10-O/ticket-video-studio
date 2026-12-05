@@ -1,0 +1,79 @@
+{
+  "id": "demo-football",
+  "category": "球赛",
+  "city": "北京",
+  "date": "2026.08.02",
+  "subtitle": "示例 · 中超联赛",
+  "show": "京沪德比 · 第 19 轮",
+  "showLines": [
+    "京沪德比",
+    "第 19 轮"
+  ],
+  "priceFrom": 120,
+  "onSaleText": "7 月 20 日 10:00",
+  "decisionTitle": "看球，坐哪儿最值？",
+  "decision": [
+    {
+      "q": "想看战术",
+      "a": "中线看台，视野最全"
+    },
+    {
+      "q": "想有气氛",
+      "a": "主队球迷区，进球一起喊"
+    },
+    {
+      "q": "带孩子",
+      "a": "角旗区看台，人少好进出"
+    }
+  ],
+  "poster": "",
+  "dateText": "8 月 2 日 · 周日 19:35",
+  "venue": "示例体育场",
+  "address": "北京市 · 示例路 8 号",
+  "tiers": [
+    {
+      "name": "角旗区",
+      "price": 120,
+      "status": "在售"
+    },
+    {
+      "name": "中线看台",
+      "price": 260,
+      "status": "紧张"
+    },
+    {
+      "name": "主席台",
+      "price": 680,
+      "status": "售罄"
+    }
+  ],
+  "scarcityLabel": "余票提示",
+  "scarcityText": "中线看台剩少量",
+  "stockRatio": 0.2,
+  "deadlineText": "距开票 4 天 · 以官方页面为准",
+  "channel": "官方票务平台",
+  "searchKey": "京沪德比 门票",
+  "refundText": "开票后 24 小时内可退，临近比赛按阶梯收取手续费，以购票页为准。",
+  "disclaimer": "示例数据。票价、余票与开票时间以官方页面为准，请通过官方渠道购票。",
+  "cta": "主场见",
+  "handle": "@示例账号",
+  "captions": {
+    "hook": "北京 · 8 月 2 日 · ¥120 起",
+    "why": "积分前四 · 主力复出 · 主场收官",
+    "decision": "按视野和气氛选看台",
+    "info": "8 月 2 日 19:35 · 示例体育场",
+    "tiers": "三档票价，先到先得",
+    "scarcity": "中线看台剩少量",
+    "channel": "搜索「京沪德比 门票」",
+    "end": "主场见"
+  },
+  "accent": "gold",
+  "whyTitle": "这场为什么值得看",
+  "why": [
+    "积分榜前四直接对话",
+    "主力前锋伤愈复出",
+    "主场收官战，赛后谢场"
+  ],
+  "socialProof": "8.6 万",
+  "socialProofLabel": "人预约购票提醒（示例）"
+}

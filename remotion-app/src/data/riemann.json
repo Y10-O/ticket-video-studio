@@ -1,0 +1,147 @@
+{
+  "id": "riemann",
+  "title": "167年，没人解开的黎曼猜想",
+  "bgm": "assets/bgm_ref.wav",
+  "beat_source": "beats.npy",
+  "scenes": [
+    {
+      "id": "s1", "kind": "title", "beats": 16,
+      "tl": "Re(s) = 1/2", "tr": "1859",
+      "heading": [["167年，没人解开的", "white"], ["黎曼猜想", "gold"], ["——", "white"]],
+      "roll": ["1859", "1889"]
+    },
+    {
+      "id": "s2", "kind": "hook", "beats": 12,
+      "tl": "RIEMANN  HYPOTHESIS", "tr": "2026",
+      "date": {"year": "2026年", "month": "11月", "day": "20日"},
+      "head": [["被", "white"], ["AI", "cyan"], ["，证明了？", "white"]],
+      "tag": [["AI", "cyan"], ["  跑在了前面", "dim"]]
+    },
+    {
+      "id": "s3", "kind": "papers", "beats": 16,
+      "tl": "1859 · 柏林科学院月报", "tr": "",
+      "pages": ["7", "8"],
+      "caption": "Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse.",
+      "sub": "1859年，黎曼写了8页纸。"
+    },
+    {
+      "id": "s4", "kind": "primes", "beats": 12,
+      "tl": "素数 · 前 1200 个", "tr": "",
+      "sub": "他猜：素数的全部秘密，藏在一条线上。"
+    },
+    {
+      "id": "s5", "kind": "zeta", "beats": 20,
+      "tl": "复平面 · ζ(1/2 + it)", "tr": "",
+      "label": [["ζ(1/2 + it)", "gold"], ["  在复平面上的轨迹", "dim"]],
+      "sub": "把 ζ 的取值画出来，每次穿过原点，就是一个零点。"
+    },
+    {
+      "id": "s6", "kind": "zeros", "beats": 12,
+      "tl": "临界线 Re(s) = 1/2", "tr": "$1,000,000",
+      "sub": "已知的零点，全部落在这条线上。一个例外都没有。"
+    },
+    {
+      "id": "s7", "kind": "millennium", "beats": 16,
+      "tl": "2000 · 克雷数学研究所", "tr": "7",
+      "items": [
+        ["庞加莱猜想", "✓ 2003 · 佩雷尔曼", true],
+        ["黎曼猜想", "悬而未决", false],
+        ["纳维–斯托克斯", "待核验", false],
+        ["P vs NP", "悬而未决", false],
+        ["杨–米尔斯理论", "悬而未决", false],
+        ["霍奇猜想", "悬而未决", false],
+        ["BSD 猜想", "悬而未决", false]
+      ],
+      "sub": "26年，人类只解开了1道。"
+    },
+    {
+      "id": "s8", "kind": "claims", "beats": 16,
+      "tl": "宣布证明 · 1945—2025", "tr": "6次",
+      "items": [
+        ["1945", "宣布：推翻了黎曼猜想", "拉德马赫"],
+        ["2004", "宣布：证明了黎曼猜想", "德布朗日"],
+        ["2015", "宣布：证明了黎曼猜想", "某大学研究者"],
+        ["2018", "宣布：证明了黎曼猜想", "阿蒂亚 · 89岁"],
+        ["2022", "预印本：一个简单证明", "—"],
+        ["2025", "预印本：一个严格证明", "—"]
+      ],
+      "seal": "作废",
+      "sub": "167年，宣布证明它的人，一个接一个。"
+    },
+    {
+      "id": "s9", "kind": "collapse", "beats": 12,
+      "tl": "依赖黎曼猜想的定理", "tr": "1000+",
+      "card_prefix": "定理", "card_note": "前提：黎曼猜想",
+      "sub": "上千条以它为前提的定理，全悬在空中。"
+    },
+    {
+      "id": "s10", "kind": "lamp", "beats": 12,
+      "tl": "1859—2026", "tr": "",
+      "paper_text": "ζ(s) = 0  ⇒  Re(s) = 1/2 ?",
+      "sub": "189年，一支笔还能写多远？"
+    },
+    {
+      "id": "s11", "kind": "news", "beats": 24,
+      "tl": "2026 · 11 · 20", "tr": "GRH",
+      "rows": [
+        ["2026 · 11 · 20   20:00 UTC", 26, "gold", 62, 0.35],
+        ["Anthropic · Levent Alpöge", 44, "white", 118, 0.55],
+        ["“I believe I have, working with Claude,", 37, "paper", 200, 0.8],
+        ["discovered a proof of the Riemann Hypothesis.”", 37, "paper", 254, 0.95],
+        ["广义黎曼猜想（GRH）· 形式化证明 · 待数学界解读", 23, "dim", 348, 1.35]
+      ],
+      "sub": "2026年11月20日，Anthropic 的数学家说：",
+      "sub2": "「我确信，我和 Claude 发现了一个证明。」"
+    },
+    {
+      "id": "s12", "kind": "lean", "beats": 16,
+      "tl": "形式化验证 · Lean 4", "tr": "0 errors",
+      "file": "RiemannHypothesis.lean",
+      "code": [
+        ["theorem", " riemann_hypothesis", " : RiemannHypothesis := by", "kw"],
+        ["-- 逐行检查：每一个推理步骤", "", "", "cmt"],
+        ["apply", " automorphy_lifting", "", "kw"],
+        ["· exact", " galois_representation_closure", "", "kw"],
+        ["· rw", " [base_change, jacquet_shalika]", "", "kw"],
+        ["· exact", " clozel_purity", "", "kw"],
+        ["· omega", "", "", "kw"],
+        ["", "", "", "kw"],
+        ["-- ✓ Lean 4 · 编译通过 · 0 errors", "", "", "ok"]
+      ],
+      "sub": "证明写成 Lean，机器逐行检查——编译通过。"
+    },
+    {
+      "id": "s13", "kind": "void", "beats": 8,
+      "tl": "可读版本 · 待提交", "tr": "?",
+      "note": "human-readable proof  ·  in progress",
+      "sub": "可是，还没有人能读懂它。"
+    },
+    {
+      "id": "s14", "kind": "human", "beats": 16,
+      "tl": "同一天 · 另一份证明", "tr": "",
+      "date": ["2026", "11月20日"],
+      "cal_note": "同一天 · 第二份证明",
+      "name": "Alessandro Masullo",
+      "role": "Stanford 博士后 · 全部由人完成",
+      "number": ["0", "12"], "unit": " 年",
+      "note": "广义黎曼猜想 · 尚未形式化 · 待核验",
+      "sub": "同一天，一个人用12年，交出了另一份。"
+    },
+    {
+      "id": "s15", "kind": "board", "beats": 12,
+      "tl": "两份证明 · 同一道题", "tr": "",
+      "sub": "他自己，也还没有完全看懂。"
+    },
+    {
+      "id": "s16", "kind": "earth", "beats": 12,
+      "tl": "167年 · 第一次", "tr": "2026",
+      "sub": "回答它的，是人类亲手造出来的东西。"
+    },
+    {
+      "id": "s17", "kind": "end", "beats": 14,
+      "tl": "Riemann · 1859—2026", "tr": "",
+      "heading": [["验证，", "white"], ["才刚刚开始。", "gold"]],
+      "sub": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+
+# 构建与渲染产物
+tickets/out/
+episodes/*/out/
+episodes/*/qa/
+episodes/*/archive/
+.remotion/
+dist/
+
+# 本地配置与凭证
+.env
+.env.*
+!.env.example
+*.token
+login-token
+
+# 系统
+.DS_Store
+Thumbs.db
